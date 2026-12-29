@@ -107,8 +107,8 @@ While working on this sprint, I got practical experience with:
 ## Demo and Submission
 
 - **GitHub Repository:** https://github.com/btwimreshl/dev-detective.git
-- **Live Website:** [Add your Vercel URL]
-- **QA Demo Video:** [Add your video link]
+- **Live Website:** https://dev-detective-five-chi.vercel.app/
+- **QA Demo Video:** 
 
 ## Author
 

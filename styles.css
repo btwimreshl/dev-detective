@@ -81,21 +81,6 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   font-size: 12px;
   letter-spacing: -0.08em;
 }
-.step-chip {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 5px 8px;
-  border-radius: 2px;
-  font-family: var(--mono);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  white-space: nowrap;
-  color: var(--accent-dark);
-  background: var(--accent-soft);
-  border: 1px solid #e8b8a8;
-}
 
 .page-shell {
   width: min(1180px, calc(100% - 40px));
