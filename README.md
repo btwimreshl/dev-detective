@@ -8,6 +8,10 @@ The main idea behind this project was to understand how JavaScript works with ex
 
 I used the native Fetch API, Promises and Async/Await to handle API requests and responses.
 
+## Project Screenshots
+
+![Dev detective Dashboard](docs/screenshot.jpg)
+
 ## Features
 
 ### Phase 1 – GitHub Profile Search
@@ -108,7 +112,7 @@ While working on this sprint, I got practical experience with:
 
 - **GitHub Repository:** https://github.com/btwimreshl/dev-detective.git
 - **Live Website:** https://dev-detective-five-chi.vercel.app/
-- **QA Demo Video:** 
+- **QA Demo Video:** https://drive.google.com/file/d/11k2SjGNVQw_tS1DWrF4c54G3oNM1OJm2/view?usp=sharing
 
 ## Author
 
